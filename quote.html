@@ -530,27 +530,28 @@
         var row = buildLeadRow();
         setSubmitting(true);
 
-        fetch(SUPABASE_URL + '/rest/v1/leads', {
+        fetch(SUPABASE_URL + '/functions/v1/lead-submit', {
           method: 'POST',
           headers: {
             'apikey': SUPABASE_ANON_KEY,
             'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-            'Content-Type': 'application/json',
-            'Prefer': 'return=minimal'
+            'Content-Type': 'application/json'
           },
           body: JSON.stringify(row)
         }).then(function (res) {
-          if (res.ok || res.status === 201) {
+          if (res.status === 201) {
             try { sessionStorage.removeItem('hvacLeadDraft'); } catch (err) { /* ignore */ }
-            // Prefer dedicated thanks page; fall back to in-page success if redirect fails
-            window.location.href = 'thanks.html';
-            return;
+            // Server-generated lead uuid (support reference only)
+            return res.json().then(function (j) {
+              try { if (j && j.lead_id) sessionStorage.setItem('hvacLeadId', j.lead_id); } catch (err) { /* ignore */ }
+              window.location.href = 'thanks.html';
+            }, function () { window.location.href = 'thanks.html'; });
           }
           return res.text().then(function (text) {
             var detail = '';
             try {
               var j = JSON.parse(text);
-              detail = j.message || j.error_description || j.hint || '';
+              detail = j.error || j.message || '';
             } catch (err) {
               detail = text ? text.slice(0, 180) : '';
             }
