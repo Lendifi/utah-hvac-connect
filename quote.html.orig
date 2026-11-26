@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Matched with Licensed HVAC Pros | Utah HVAC Connect</title>
+  <meta name="description" content="Request a match with licensed Utah HVAC contractors in Salt Lake &amp; Utah County. ~2 min. Free for homeowners. Pros contact you — we don’t install or quote.">
+  <link rel="canonical" href="https://utahhvacconnect.com/quote.html">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#0a1a2b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Utah HVAC Connect">
+  <meta property="og:title" content="Get Matched with Licensed HVAC Pros | Utah HVAC Connect">
+  <meta property="og:description" content="Request a match with licensed Utah HVAC contractors in Salt Lake &amp; Utah County. About 2 minutes. Free for homeowners.">
+  <meta property="og:url" content="https://utahhvacconnect.com/quote.html">
+  <meta property="og:image" content="https://utahhvacconnect.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Utah HVAC Connect: get matched with licensed Utah HVAC shops">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">UH</span>
+        <span>Utah HVAC Connect</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-controls="navLinks" id="navToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="quote.html" class="active">Get Help</a>
+        <a href="for-contractors.html">For Contractors</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="quote.html" class="nav-cta">Get connected →</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="ridge" aria-hidden="true"><svg viewBox="0 0 1440 110" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path fill="#24507a" opacity=".55" d="M0 70 L120 40 L230 62 L360 20 L470 55 L600 28 L720 60 L850 14 L980 52 L1100 30 L1230 58 L1340 26 L1440 46 L1440 110 L0 110Z"/><path fill="#ffffff" d="M0 92 L180 70 L360 88 L560 66 L760 90 L960 70 L1160 88 L1320 72 L1440 84 L1440 110 L0 110Z"/></svg></div>
+    <div class="container">
+      <span class="eyebrow">Free match request · about 2 minutes</span>
+      <h1>Get help from licensed Utah HVAC shops</h1>
+      <p>Connect with local licensed pros. Free for homeowners. No obligation.</p>
+    </div>
+  </div>
+
+  <div class="container quote-layout">
+  <div class="form-wrap">
+   <div class="form-shell">
+    <div class="progress-labels">
+      <span>Service</span>
+      <span>Location</span>
+      <span>Contact</span>
+      <span>Consent</span>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true">
+      <div class="progress-step active" data-step="1"></div>
+      <div class="progress-step" data-step="2"></div>
+      <div class="progress-step" data-step="3"></div>
+      <div class="progress-step" data-step="4"></div>
+    </div>
+
+    <div class="form-card" id="formCard">
+      <form id="leadForm" novalidate>
+        <!-- STEP 1 -->
+        <div class="form-step active" data-step="1">
+          <h2>What do you need?</h2>
+          <p class="step-desc">Select the service type and how soon you need help.</p>
+
+          <div class="field">
+            <label>Service type</label>
+            <div class="radio-group" role="radiogroup" aria-label="Service type">
+              <div class="radio-option">
+                <input type="radio" name="serviceType" id="svc-repair" value="repair" required>
+                <label for="svc-repair">Repair</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" name="serviceType" id="svc-replace" value="replace">
+                <label for="svc-replace">Replace</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" name="serviceType" id="svc-install" value="install">
+                <label for="svc-install">Install</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" name="serviceType" id="svc-tuneup" value="tune-up">
+                <label for="svc-tuneup">Tune-up</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" name="serviceType" id="svc-unsure" value="unsure">
+                <label for="svc-unsure">I'm not sure</label>
+              </div>
+            </div>
+            <div class="field-error" id="err-serviceType">Please select a service type.</div>
+          </div>
+
+          <div class="field">
+            <label>Urgency</label>
+            <div class="radio-group cols-3" role="radiogroup" aria-label="Urgency">
+              <div class="radio-option">
+                <input type="radio" name="urgency" id="urg-today" value="today" required>
+                <label for="urg-today">Today</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" name="urgency" id="urg-week" value="this week">
+                <label for="urg-week">This week</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" name="urgency" id="urg-planning" value="planning">
+                <label for="urg-planning">Planning</label>
+              </div>
+            </div>
+            <div class="field-error" id="err-urgency">Please select urgency.</div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-primary" data-next>Continue →</button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="form-step" data-step="2">
+          <h2>Where is the home?</h2>
+          <p class="step-desc">We use ZIP to match licensed contractors near you.</p>
+
+          <div class="field">
+            <label for="zip">ZIP code</label>
+            <input type="text" id="zip" name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="e.g. 84095" required autocomplete="postal-code">
+            <div class="field-error" id="err-zip">Enter a valid 5-digit ZIP.</div>
+          </div>
+
+          <div class="field">
+            <label for="city">City <span class="optional">(optional)</span></label>
+            <input type="text" id="city" name="city" placeholder="e.g. South Jordan" autocomplete="address-level2">
+          </div>
+
+          <div class="field">
+            <label>Are you the homeowner?</label>
+            <div class="radio-group" role="radiogroup" aria-label="Homeowner">
+              <div class="radio-option">
+                <input type="radio" name="homeowner" id="ho-yes" value="yes" required>
+                <label for="ho-yes">Yes</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" name="homeowner" id="ho-no" value="no">
+                <label for="ho-no">No</label>
+              </div>
+            </div>
+            <div class="field-error" id="err-homeowner">Please indicate if you are the homeowner.</div>
+          </div>
+
+          <div class="field">
+            <label for="systemAge">System age <span class="optional">(optional)</span></label>
+            <select id="systemAge" name="systemAge">
+              <option value="">Select if known…</option>
+              <option value="under 5">Under 5 years</option>
+              <option value="5-10">5–10 years</option>
+              <option value="10-15">10–15 years</option>
+              <option value="15+">15+ years</option>
+              <option value="unsure">Unsure</option>
+            </select>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-secondary" data-back>← Back</button>
+            <button type="button" class="btn btn-primary" data-next>Continue →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="form-step" data-step="3">
+          <h2>How can we reach you?</h2>
+          <p class="step-desc">Light contact info only — no SSN, DOB, or payment details.</p>
+
+          <div class="name-row">
+            <div class="field">
+              <label for="firstName">First name</label>
+              <input type="text" id="firstName" name="firstName" required autocomplete="given-name">
+              <div class="field-error" id="err-firstName">First name is required.</div>
+            </div>
+            <div class="field">
+              <label for="lastName">Last name</label>
+              <input type="text" id="lastName" name="lastName" required autocomplete="family-name">
+              <div class="field-error" id="err-lastName">Last name is required.</div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="mobile">Mobile phone</label>
+            <input type="tel" id="mobile" name="mobile" required autocomplete="tel" placeholder="(801) 555-0100" inputmode="tel">
+            <div class="field-error" id="err-mobile">Enter a valid 10-digit US mobile number.</div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
+            <div class="field-error" id="err-email">Enter a valid email address.</div>
+          </div>
+
+          <div class="field">
+            <label>Preferred contact window</label>
+            <div class="radio-group cols-3" role="radiogroup" aria-label="Preferred contact window">
+              <div class="radio-option">
+                <input type="radio" name="contactWindow" id="cw-morning" value="morning" required>
+                <label for="cw-morning">Morning</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" name="contactWindow" id="cw-afternoon" value="afternoon">
+                <label for="cw-afternoon">Afternoon</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" name="contactWindow" id="cw-evening" value="evening">
+                <label for="cw-evening">Evening</label>
+              </div>
+            </div>
+            <div class="field-error" id="err-contactWindow">Please select a contact window.</div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-secondary" data-back>← Back</button>
+            <button type="button" class="btn btn-primary" data-next>Continue →</button>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="form-step" data-step="4">
+          <h2>Confirm &amp; submit</h2>
+          <p class="step-desc">One more step — please confirm how you’d like to be contacted about this request.</p>
+
+          <div class="consent-box" id="consentBox">
+            <div class="consent-row">
+              <input type="checkbox" id="tcpaConsent" name="tcpaConsent" value="yes" required>
+              <label for="tcpaConsent">
+                Yes, licensed HVAC contractors may call or text me about this request at the number I provided.
+                Msg/data rates may apply. Consent is not a condition of purchase.
+                See our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.
+              </label>
+            </div>
+            <div class="field-error" id="err-tcpaConsent">Please check the box to continue.</div>
+          </div>
+
+          <div class="form-submit-error" id="submitError" role="alert" hidden></div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-secondary" data-back>← Back</button>
+            <button type="submit" class="btn btn-primary" id="submitBtn">Submit request</button>
+          </div>
+        </div>
+      </form>
+
+      <!-- Success -->
+      <div class="success-screen" id="successScreen">
+        <div class="success-icon">✓</div>
+        <h2>Request received</h2>
+        <p style="color:var(--slate-600);font-size:0.95rem;">
+          Thanks — licensed pros in your area will reach out about your request
+          during your preferred contact window.
+        </p>
+        <div style="margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:0.75rem;justify-content:center;">
+          <a href="index.html" class="btn btn-primary">Back to home</a>
+          <a href="quote.html" class="btn btn-secondary">Submit another</a>
+        </div>
+      </div>
+    </div>
+   </div>
+  </div>
+
+  <aside class="quote-aside" aria-label="About your request">
+    <div class="aside-card">
+      <h3>What happens next</h3>
+      <ol class="aside-steps">
+        <li>Your request goes to licensed Utah HVAC contractors serving your area.</li>
+        <li>Matched shops contact you about your request during your preferred contact window.</li>
+        <li>Review options from matched shops and hire who you want — or none at all.</li>
+      </ol>
+    </div>
+    <div class="aside-card">
+      <h3>Good to know</h3>
+      <ul class="aside-list">
+        <li>Free for homeowners. Contractors who receive leads pay us.</li>
+        <li>Light contact info only — no SSN, DOB, or payment details.</li>
+        <li>We’re a matchmaker: we don’t install, diagnose, or quote.</li>
+        <li>Check any license on DOPL’s free <a href="https://secure.utah.gov/llv/search/index.html" rel="noopener">Licensee Lookup</a>.</li>
+      </ul>
+    </div>
+    <div class="aside-card safety">
+      <h3>Smell gas?</h3>
+      <p>Don’t use this form. Leave the home, then call 911 or Enbridge Gas at <a href="tel:18007671689">1-800-767-1689</a> from outside.</p>
+    </div>
+  </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><span class="logo-mark" aria-hidden="true">UH</span>Utah HVAC Connect</div>
+          <p class="footer-domain"><a href="https://utahhvacconnect.com">utahhvacconnect.com</a></p>
+          <p class="footer-disclaimer">
+            We match homeowners with licensed Utah HVAC contractors. We are not an HVAC contractor, do not perform HVAC work, and do not provide quotes.
+          </p>
+          <p class="footer-disclaimer">Utah HVAC Connect is an Apex Lead Group, LLC company.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About us</a>
+          <a href="how-it-works.html">How it works</a>
+          <a href="how-we-make-money.html">How we make money</a>
+          <a href="editorial-policy.html">Editorial policy</a>
+          <a href="why-we-exist.html">Why Utah HVAC Connect exists</a>
+          <a href="is-it-legit.html">Is Utah HVAC Connect legit?</a>
+          <a href="contractor-partners.html">Contractor partners</a>
+          <a href="press.html">Press</a>
+          <a href="utah-hvac-report.html">2026 Utah HVAC Report</a>
+          <a href="winter-furnace-no-heat-utah.html">Winter furnace / no heat</a>
+          <a href="furnace-replacement-utah.html">Furnace replacement</a>
+          <a href="ac-heat-pump-replacement-utah.html">AC &amp; heat pump replacement</a>
+        </div>
+        <div class="footer-col">
+          <h4>Service areas</h4>
+          <a href="furnace-repair-lehi-ut.html">Lehi (84043)</a>
+          <a href="hvac-american-fork-ut.html">American Fork (84003)</a>
+          <a href="hvac-riverton-herriman-ut.html">Riverton &amp; Herriman</a>
+          <a href="hvac-west-jordan-south-jordan-ut.html">West Jordan &amp; South Jordan</a>
+          <a href="hvac-draper-sandy-ut.html">Draper &amp; Sandy</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="privacy.html">Privacy policy</a>
+          <a href="terms.html">Terms of service</a>
+          <a href="tcpa-disclosure.html">TCPA disclosure</a>
+          <a href="do-not-sell.html">Do Not Sell or Share My Personal Information</a>
+          <a href="licenses.html">Licenses</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Apex Lead Group, LLC</span>
+        <span><a href="quote.html" style="color:inherit">Get connected</a> · <a href="for-contractors.html" style="color:inherit">For contractors</a> · <a href="mailto:hello@utahhvacconnect.com" style="color:inherit">hello@utahhvacconnect.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    (function () {
+      var SUPABASE_URL = 'https://cevwtjemggmnqprazabj.supabase.co';
+      var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNldnd0amVtZ2dtbnFwcmF6YWJqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTEzMzk5NzEsImV4cCI6MjEwNjkxNTk3MX0.EJuoAEn2eAEm_sdilk_pvR69qHWkVrOvv55SclOr4VE';
+
+      var current = 1;
+      var total = 4;
+      var form = document.getElementById('leadForm');
+      var success = document.getElementById('successScreen');
+      var submitBtn = document.getElementById('submitBtn');
+      var submitError = document.getElementById('submitError');
+      var submitting = false;
+
+      function showStep(n) {
+        current = n;
+        document.querySelectorAll('.form-step').forEach(function (el) {
+          el.classList.toggle('active', parseInt(el.dataset.step, 10) === n);
+        });
+        document.querySelectorAll('.progress-step').forEach(function (el) {
+          var s = parseInt(el.dataset.step, 10);
+          el.classList.toggle('active', s === n);
+          el.classList.toggle('done', s < n);
+        });
+        window.scrollTo({ top: document.querySelector('.form-wrap').offsetTop - 80, behavior: 'smooth' });
+      }
+
+      function clearErrors(stepEl) {
+        stepEl.querySelectorAll('.field-error').forEach(function (e) { e.classList.remove('show'); });
+        stepEl.querySelectorAll('.error').forEach(function (e) { e.classList.remove('error'); });
+        var box = stepEl.querySelector('#consentBox');
+        if (box) box.classList.remove('error-border');
+      }
+
+      function showErr(id) {
+        var el = document.getElementById(id);
+        if (el) el.classList.add('show');
+      }
+
+      function radioChecked(name) {
+        return !!form.querySelector('input[name="' + name + '"]:checked');
+      }
+
+      function normalizeMobile(raw) {
+        var digits = String(raw || '').replace(/\D/g, '');
+        if (digits.length === 11 && digits[0] === '1') digits = digits.slice(1);
+        return digits;
+      }
+
+      function validateStep(n) {
+        var stepEl = form.querySelector('.form-step[data-step="' + n + '"]');
+        clearErrors(stepEl);
+        var ok = true;
+
+        if (n === 1) {
+          if (!radioChecked('serviceType')) { showErr('err-serviceType'); ok = false; }
+          if (!radioChecked('urgency')) { showErr('err-urgency'); ok = false; }
+        }
+
+        if (n === 2) {
+          var zip = document.getElementById('zip');
+          if (!/^\d{5}$/.test(zip.value.trim())) {
+            zip.classList.add('error');
+            showErr('err-zip');
+            ok = false;
+          }
+          if (!radioChecked('homeowner')) { showErr('err-homeowner'); ok = false; }
+        }
+
+        if (n === 3) {
+          var fn = document.getElementById('firstName');
+          var ln = document.getElementById('lastName');
+          var mobile = document.getElementById('mobile');
+          var email = document.getElementById('email');
+          if (!fn.value.trim()) { fn.classList.add('error'); showErr('err-firstName'); ok = false; }
+          if (!ln.value.trim()) { ln.classList.add('error'); showErr('err-lastName'); ok = false; }
+          if (normalizeMobile(mobile.value).length !== 10) {
+            mobile.classList.add('error');
+            showErr('err-mobile');
+            ok = false;
+          }
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+            email.classList.add('error');
+            showErr('err-email');
+            ok = false;
+          }
+          if (!radioChecked('contactWindow')) { showErr('err-contactWindow'); ok = false; }
+        }
+
+        if (n === 4) {
+          var consent = document.getElementById('tcpaConsent');
+          if (!consent.checked) {
+            document.getElementById('consentBox').classList.add('error-border');
+            showErr('err-tcpaConsent');
+            ok = false;
+          }
+        }
+
+        return ok;
+      }
+
+      function getVal(name) {
+        var el = form.elements[name];
+        if (!el) return '';
+        if (el.length && el[0].type === 'radio') {
+          var checked = form.querySelector('input[name="' + name + '"]:checked');
+          return checked ? checked.value : '';
+        }
+        if (el.type === 'checkbox') return el.checked ? 'yes' : 'no';
+        return (el.value || '').trim();
+      }
+
+      function mapSystemAge(raw) {
+        if (!raw) return null;
+        // Normalize en/em dashes to ASCII hyphen for DB check constraint
+        var v = raw.replace(/[\u2013\u2014]/g, '-');
+        var allowed = { 'under 5': 1, '5-10': 1, '10-15': 1, '15+': 1, 'unsure': 1 };
+        return allowed[v] ? v : null;
+      }
+
+      function buildLeadRow() {
+        var city = getVal('city');
+        return {
+          service_type: getVal('serviceType'),
+          urgency: getVal('urgency'),
+          zip: getVal('zip'),
+          city: city || null,
+          homeowner: getVal('homeowner') === 'yes',
+          system_age: mapSystemAge(getVal('systemAge')),
+          first_name: getVal('firstName'),
+          last_name: getVal('lastName'),
+          mobile: normalizeMobile(getVal('mobile')),
+          email: getVal('email'),
+          contact_window: getVal('contactWindow'),
+          tcpa_consent: true,
+          user_agent: navigator.userAgent || null,
+          referrer: document.referrer || null
+        };
+      }
+
+      function showSubmitError(msg) {
+        submitError.hidden = false;
+        submitError.textContent = msg;
+      }
+
+      function clearSubmitError() {
+        submitError.hidden = true;
+        submitError.textContent = '';
+      }
+
+      function renderSuccess() {
+        form.style.display = 'none';
+        document.querySelector('.progress-labels').style.display = 'none';
+        document.getElementById('progress').style.display = 'none';
+        success.classList.add('show');
+        window.scrollTo({ top: document.querySelector('.form-wrap').offsetTop - 80, behavior: 'smooth' });
+      }
+
+      function setSubmitting(on) {
+        submitting = on;
+        submitBtn.disabled = on;
+        submitBtn.textContent = on ? 'Submitting…' : 'Submit request';
+      }
+
+      form.querySelectorAll('[data-next]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (validateStep(current) && current < total) showStep(current + 1);
+        });
+      });
+
+      form.querySelectorAll('[data-back]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (current > 1) showStep(current - 1);
+        });
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (submitting) return;
+        if (!validateStep(4)) return;
+        clearSubmitError();
+
+        var row = buildLeadRow();
+        setSubmitting(true);
+
+        fetch(SUPABASE_URL + '/rest/v1/leads', {
+          method: 'POST',
+          headers: {
+            'apikey': SUPABASE_ANON_KEY,
+            'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
+            'Content-Type': 'application/json',
+            'Prefer': 'return=minimal'
+          },
+          body: JSON.stringify(row)
+        }).then(function (res) {
+          if (res.ok || res.status === 201) {
+            try { sessionStorage.removeItem('hvacLeadDraft'); } catch (err) { /* ignore */ }
+            // Prefer dedicated thanks page; fall back to in-page success if redirect fails
+            window.location.href = 'thanks.html';
+            return;
+          }
+          return res.text().then(function (text) {
+            var detail = '';
+            try {
+              var j = JSON.parse(text);
+              detail = j.message || j.error_description || j.hint || '';
+            } catch (err) {
+              detail = text ? text.slice(0, 180) : '';
+            }
+            throw new Error(detail || ('Save failed (HTTP ' + res.status + ').'));
+          });
+        }).catch(function (err) {
+          setSubmitting(false);
+          showSubmitError(
+            'We could not save your request. Please try again in a moment. ' +
+            (err && err.message ? '(' + err.message + ')' : '')
+          );
+        });
+      });
+    })();
+  </script>
+  <script>
+    // Mockup addition: prefill ZIP when arriving from the homepage "Get matched" box (?zip=84043).
+    (function () {
+      try {
+        var z = new URLSearchParams(window.location.search).get('zip');
+        if (z && /^\d{5}$/.test(z)) document.getElementById('zip').value = z;
+      } catch (e) { /* ignore */ }
+    })();
+  </script>
+</body>
+</html>
