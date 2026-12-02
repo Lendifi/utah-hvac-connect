@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Utah HVAC Connect logo mark">
+  <defs>
+    <linearGradient id="uh-mark" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff8a3d"/>
+      <stop offset="45%" stop-color="#f26a1b"/>
+      <stop offset="55%" stop-color="#3a7fc4"/>
+      <stop offset="100%" stop-color="#7cc7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="9" fill="url(#uh-mark)"/>
+  <g transform="translate(6.000,21.141) scale(0.006636,-0.006636)"><path d="M738 -18Q546 -18 401.5 49.5Q257 117 176.5 241.5Q96 366 96 536V1490H500V570Q500 500 531.0 446.5Q562 393 615.5 362.5Q669 332 738 332Q808 332 862.0 362.5Q916 393 947.0 446.5Q978 500 978 570V1490H1382V536Q1382 366 1301.0 241.5Q1220 117 1075.0 49.5Q930 -18 738 -18Z" fill="#ffffff"/></g>
+  <g transform="translate(15.808,21.141) scale(0.006636,-0.006636)"><path d="M96 0V1490H500V924H1036V1490H1440V0H1036V598H500V0Z" fill="#ffffff"/></g>
+</svg>
